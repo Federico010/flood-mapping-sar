@@ -1,0 +1,11 @@
+# Tested with Python 3.10 (headless run of both events, December 2026)
+earthengine-api==1.7.48
+geemap==0.37.2
+pandas==2.3.3
+numpy==2.2.6
+pillow==12.3.0
+requests==2.34.2
+matplotlib==3.10.9
+jupyter>=1.0
+nbconvert==7.17.2
+ipykernel==7.3.0
